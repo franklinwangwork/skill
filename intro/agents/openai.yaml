@@ -1,0 +1,3 @@
+interface:
+  display_name: "intro"
+  short_description: "用中文讲清词义、使用理由、场景、用法和解决的问题，附英式音标与全称"
